@@ -1,0 +1,74 @@
+:root {
+  --background: #070a10;
+  --foreground: #e8eaef;
+
+  --frame-bg: #070a10;
+  --frame-text: #e8eaef;
+  --frame-muted: #a8b0bf;
+  --frame-dim: #6b7380;
+  --frame-border: color-mix(in oklab, #e8eaef 12%, transparent);
+  --frame-surface: #101520;
+  --frame-input: #0c1018;
+  --frame-accent: #6ea8ff;
+  --frame-accent-fg: #070a10;
+  --frame-danger: #ff8b7a;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --background: #f6f4f0;
+    --foreground: #141820;
+
+    --frame-bg: #f6f4f0;
+    --frame-text: #141820;
+    --frame-muted: #4b5565;
+    --frame-dim: #6b7380;
+    --frame-border: color-mix(in oklab, #141820 12%, transparent);
+    --frame-surface: #ffffff;
+    --frame-input: #ffffff;
+    --frame-accent: #2563eb;
+    --frame-accent-fg: #ffffff;
+    --frame-danger: #b42318;
+  }
+}
+
+html {
+  height: 100%;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
